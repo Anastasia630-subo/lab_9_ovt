@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Лабораторная работа №10. Анализ строковых данных в PHP">
+  <title>Биябева Анастасия Алексеевна · 251-361 · Лабораторная №10</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/LogoMospolytech.jpg" alt="Логотип Московского Политеха" width="46" height="46">
+        <span>Московский Политех</span>
+      </div>
+      <div class="header-details">
+        <strong>Биябева Анастасия Алексеевна</strong>
+        <span>Группа 251-361 · Лабораторная работа №10</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <div class="content-width">
+      <div class="page-heading">
+        <span class="eyebrow">PHP · СТРОКИ И КОДИРОВКИ</span>
+        <h1>Анализ текста</h1>
+        <p>Введите текст на русском или английском языке. Программа подсчитает символы, буквы, цифры, знаки препинания и слова.</p>
+      </div>
+
+      <section class="panel" aria-labelledby="form-title">
+        <h2 id="form-title">Текст для анализа</h2>
+        <form action="result.php" method="post" accept-charset="UTF-8">
+          <label class="field-label" for="data">Исходный текст</label>
+          <textarea id="data" name="data" rows="11" placeholder="Например: Привет, мир! Hello, world! 123"></textarea>
+          <div class="form-bottom">
+            <span class="hint">Учитываются пробелы, переносы строк и повторения символов.</span>
+            <button class="submit-button" type="submit">Анализировать</button>
+          </div>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>Лабораторная работа №10</span>
+      <span>Анализ текста · UTF-8 · PHP</span>
+    </div>
+  </footer>
+</body>
+</html>
